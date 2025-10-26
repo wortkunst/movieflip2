@@ -1,0 +1,5 @@
+{
+  "name": "Movie Flip Game",
+  "description": "A fun word-guessing game where you guess the original movie title based on a flipped or opposite version of it. Test your film knowledge and solve all the puzzles!",
+  "requestFramePermissions": []
+}
